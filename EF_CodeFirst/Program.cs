@@ -1,4 +1,6 @@
-﻿namespace EF_CodeFirst
+﻿using Entities;
+
+namespace EF_CodeFirst
 {
     internal class Program
     {

@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace EF_CodeFirst
+namespace Entities
 {
     public  class Unit
     {

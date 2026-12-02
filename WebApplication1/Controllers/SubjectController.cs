@@ -13,21 +13,7 @@ namespace WebApplication1.Controllers
         [HttpGet]
         public List <Subject > Get()
         {
-            try
-            {
-                using SylabusDBContext sylabusDBContext = new SylabusDBContext();
-                var list = sylabusDBContext.Subjects.ToList();
-                return list;
-            }
-            catch (Exception e)
-            {
-                Console.Beep();
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine($"Error !!!! {e.Message} - {e.InnerException?.Message}");
-                Console.ForegroundColor = ConsoleColor.White;
-                return null;
-
-            }
+           
         }
 
         // GET api/<SubjectController>/5

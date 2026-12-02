@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations.Schema;
 
-namespace EF_CodeFirst
+namespace Entities
 {
     [ComplexType]
 
