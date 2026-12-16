@@ -13,14 +13,14 @@ namespace Entities
         [DatabaseGenerated(DatabaseGeneratedOption.None )]
         
         public int Id { get; set; }
-        [Column("Name") ]
 
+        [Column("Name") ]
         [MaxLength(10)]
         public string SubUnitName { get; set; }
 
         public int ParentUnitId { get; set; }
         public Unit Unit { get; set; }
 
-        public int ParentUnit { get; set; }
+        
     }
 }
