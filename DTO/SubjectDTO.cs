@@ -9,7 +9,7 @@ namespace DTO
     public  class SubjectDTO
     {
         public int Id { get; set; }
-        public string Name { get; set; }
+        public string SubjectName { get; set; }
 
         public int UnitsCount { get; set; }
     }
