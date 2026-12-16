@@ -1,4 +1,6 @@
-﻿using EF_CodeFirst;
+﻿global using DTO;
+ 
+ 
 using Microsoft.AspNetCore.Mvc;
 
 // For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
@@ -11,21 +13,15 @@ namespace API.Controllers
     {
         // GET: api/<SubjectController>
         [HttpGet]
-        public List <Subject > Get()
+        public    List <SubjectDTO> Get()
         {
             try
             {
-                using SylabusDBContext sylabusDBContext = new SylabusDBContext();
-                var list = sylabusDBContext.Subjects.ToList();
-                return list;
+                return new BL.SubjectBL().GetAllSubjects();
             }
             catch (Exception e)
             {
-                Console.Beep();
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine($"Error !!!! {e.Message} - {e.InnerException?.Message}");
-                Console.ForegroundColor = ConsoleColor.White;
-                return null;
+                return null;  
 
             }
         }

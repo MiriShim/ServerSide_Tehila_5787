@@ -16,5 +16,7 @@ namespace Entities
 
         public int SubjectId { get; set; }
         public Subject Subject { get; set; }
+
+        public ICollection<SubUnit> SubUnits { get; set; }
     }
 }
